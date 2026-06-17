@@ -1,15 +1,18 @@
+
 header { 
     background-color: rgba(25, 57, 80, 0.964);
     color: white;
     text-align:center ;
     padding: 25px;
-    margin: -11px;
+    margin: 0;
+    box-sizing: border-box; 
 }
-header h1 {
+h1 {
+    margin: 0;
     font-size: 45px;
     }
     header h2 {color: white;
-    text-align:center
+    text-align:center;
       padding-bottom: 7px;
       }
 
@@ -22,7 +25,7 @@ body{
     background-color: rgb(219, 219, 213);
     color: black;
     text-align: left;
-    padding: 3px;
+    margin: 0;
 }
 
 h2{
@@ -58,8 +61,10 @@ footer {
     text-align:center ;
     padding: 25px;
 font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
-    display: block; 
-    
+    margin: 0; 
+
 }
 
-footer a {color: white;}
+footer a {color: white;
+ 
+}
